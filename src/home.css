@@ -1,0 +1,170 @@
+body.home-background {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.main-content{
+  max-width: 800px;
+  margin-top: 80px;
+  margin: 65px auto;
+  min-height: calc(100vh-80px);
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  box-shadow:  0 8px 32px rgba(0,0,0,0.08),
+}
+
+.center-content{
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.main-zagolovok{
+  text-align: center;
+}
+
+.oglav{
+  background: none;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 4px;
+}
+
+.spisok-title{
+  font-size: 16px;
+  font-weight: 590;
+  color: #000;
+  margin: 0 0 5px 0;
+  display: block;
+}
+
+.top5link{
+  display: block;
+  text-decoration: none;
+  margin-bottom: 2px;
+}
+
+.top5link:hover{
+  color: #000000;
+  padding-left: 3px;
+}
+
+.spanheadtext{
+  display: -webkit-box;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000;
+  text-align: left;
+}
+
+#top5,
+.comp-cards{
+  scroll-margin-top: 60px;
+}
+
+[id]{
+  scroll-margin-top: 100px;
+}
+
+.oglav-spisok{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+}
+
+.item-spisok{
+  margin: 0;
+  padding: 0;
+}
+
+.item-link{
+  display: block;
+  padding: 0;
+  text-decoration: none;
+  color: #4d58638f;
+  font-size: 15px;
+  transition: all 0.2s;
+  position: relative;
+  line-height: 1.3;
+}
+
+.item-link:hover{
+  color: #000000;
+  padding-left: 3px;
+}
+
+.divlogo{
+  text-align: center;
+  margin: 20px 0;
+}
+
+.logo{
+  max-width: 80%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.spisok{
+  display: flex;
+  flex-direction: column;
+}
+
+.h1{
+  font-size: 40px;
+}
+
+.h2{
+  font-size: 35px;
+}
+
+.h3{
+  font-size: 30px
+}
+
+.comp-found{
+  font-size: 20px;
+  font-style: italic;
+  text-align: right;
+}
+
+.comp-emp{
+  font-size: 20px;
+  font-style: italic;
+  text-align: right;
+}
+
+.comp-market{
+  font-size: 20px;
+  font-style: normal;
+  text-align: start;
+  margin: 10px 80px;
+}
+
+.main-text{
+  font-size: 25px;
+  font-style: normal;
+  text-indent: 40px;
+  text-align: justify;
+}
+
+.disc-text{
+  font-size: 25px;
+  font-style: normal;
+  text-indent: 40px;
+  text-align: left;
+}
+
+.market-list{
+  list-style-type:circle;
+  padding: 0;
+  margin: 10px 15px;
+  text-align: start;
+}
+
+.market-ittem{
+  padding: 8px;
+  font-size: 18px;
+}

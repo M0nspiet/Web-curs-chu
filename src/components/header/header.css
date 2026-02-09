@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8%;
+    width: 100%;
+    z-index: 1000;
+    height: 60px;
+}
+
+header nav ul li{
+    justify-content: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    float: left;
+    list-style: none;
+}
+
+header nav ul li button{
+    padding: 15px;
+    display: block;
+    font: 15px;
+    color:rgb(0, 0, 0);
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background: none;
+}
+
+header nav ul li button:hover{
+    background: black;
+    color: white;
+}
+
+.logo{
+    position: absolute;
+    left: 0;
+    width: 100px;
+}
+
+.logoPNG{
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    background: none;
+    cursor: pointer;
+    border: none;
+}
+
+.Reg{
+    background: none;
+    position: absolute;
+    right:0;
+    width: 180px;
+    color:white;
+}
+
+.SingIn{
+    background: white;
+    position: absolute;
+    width: 70%;
+    border: none;
+    top: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+}
